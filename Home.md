@@ -3,7 +3,7 @@
 
 
 
-<img src="https://raw.githubusercontent.com/mlukasek/M5_NightscoutMon/master/images/M5NS_mon_2019-06-20_page1.jpg" style="zoom:33%;" />
+<img src="https://raw.githubusercontent.com/mlukasek/M5_NightscoutMon/master/images/M5NS_mon_2019-06-20_page1.jpg" style="zoom:20%;" />
 
 </br>
 
