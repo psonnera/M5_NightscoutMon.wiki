@@ -14,7 +14,7 @@ If your computer runs Windows 10
 
 - Go here: https://docs.m5stack.com/#/en/arduino/arduino_development and download the driver.
 
-![](/images/InstallPC00.png)
+[[/images/installPC01.pgn]]
 </br>
 
 If you’re running an older version of Windows
