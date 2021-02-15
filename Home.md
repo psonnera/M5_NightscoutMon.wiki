@@ -9,8 +9,8 @@
 
 </br>
 
-### Easy install with [Windows](../wiki/Windows.md)
+### Easy install with [Windows](../wiki/Windows)
 
-### Easy install with [Mac](../wiki/Mac.md)
+### Easy install with [Mac](../wiki/Mac)
 
 ### 
