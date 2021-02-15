@@ -14,7 +14,7 @@ If your computer runs Windows 10
 
 - Go here: https://docs.m5stack.com/#/en/arduino/arduino_development and download the driver.
 
-<img src="./images/installPC00.png" style="zoom:80%;" />
+<img src="/images/installPC00.png" style="zoom:80%;" />
 
 </br>
 
@@ -22,7 +22,7 @@ If you’re running an older version of Windows
 
 - Go to of SiLabs https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers and choose the version matching your operating system.
 
-<img src="./images/installPC01.png" style="zoom:80%;" />
+<img src="/images/installPC01.png" style="zoom:80%;" />
 
 </br>
 
@@ -32,7 +32,7 @@ Open the extracted folder and run the installer for the correct platform type of
 
 Next, Accept, Next, Finish.
 
-<img src="./images/installPC03.png" style="zoom:80%;" />
+<img src="/images/installPC03.png" style="zoom:80%;" />
 
 </br>
 
@@ -47,7 +47,7 @@ Open this link in a new tab [https://github.com/mlukasek/M5_NightscoutMon/releas
 Select the .zip file matching your device (Core or Core2) and download it:
 ***Note:*** *take the latest release and not the one from the example below*
 
-<img src="./images/installPC04.png" style="zoom:80%;" />
+<img src="/images/installPC04.png" style="zoom:80%;" />
 
 </br>
 
@@ -55,13 +55,13 @@ From the Downloads folder, extract the .zip file to `C:\`
 
 **You can extract it wherever you want, but avoid a path name with spaces inside.**
 
-<img src="./images/installPC05.png" style="zoom:90%;" />
+<img src="/images/installPC05.png" style="zoom:90%;" />
 
 </br>
 
 Click Extract
 
-<img src="./images/installPC06.png" style="zoom:80%;" />
+<img src="/images/installPC06.png" style="zoom:80%;" />
 
 </br>
 
@@ -72,17 +72,17 @@ Open the device manager and check:
 1. M5Stack is there
 2. Which COM port it uses
 
-<img src="./images/installPC07.png" style="zoom:80%;" />
+<img src="/images/installPC07.png" style="zoom:80%;" />
 
 From the folder `C:\M5Burner_NightscoutMon-master` (or the other folder you selected when extracting the .zip file) run the program `M5Burner.exe`
 
-<img src="./images/installPC08.png" style="zoom:90%;" />
+<img src="/images/installPC08.png" style="zoom:90%;" />
 
 </br>
 
 If your computer uses Windows Defender you will need to authorize it to run.
 
-<img src="./images/installPC09.png" style="zoom:90%;" />
+<img src="/images/installPC09.png" style="zoom:90%;" />
 
 This program was provided directly from M5Stack (Shenzhen Mingzhan Information Technology Co., Ltd.) with authorization to redistribute. We consider it as safe to run.
 
@@ -92,7 +92,7 @@ The application opens, select your COM port, make baudrate 921600 and select the
 
 *Note: I removed the COM number to avoid confusion since it might be different.*
 
-<img src="./images/installPC10.png" style="zoom:90%;" />
+<img src="/images/installPC10.png" style="zoom:90%;" />
 
 </br>
 
@@ -100,13 +100,13 @@ Click `Erase`, you should see messages in the window.
 
 If you don't see error messages but the operation doesn't seem to complete, skip this step.
 
-<img src="./images/installPC11.png" style="zoom:90%;" />
+<img src="/images/installPC11.png" style="zoom:90%;" />
 
 </br>
 
 Click `Burn` 
 
-<img src="./images/installPC12.png" style="zoom:90%;" />
+<img src="/images/installPC12.png" style="zoom:90%;" />
 
 </br>
 
@@ -126,7 +126,7 @@ Copy these two files from the project folder SD: `C:\Users\...\Downloads\M5_Nigh
 
  ***Note: Don’t copy the folder: just these two files***
 
-<img src="./images/installPC13.png" style="zoom:90%;" />
+<img src="/images/installPC13.png" style="zoom:90%;" />
 
 Open the M5SN.ini file with a text editor, like Notepad.
 
@@ -136,7 +136,7 @@ Open the M5SN.ini file with a text editor, like Notepad.
 
 If you don't have a way to read it on your PC and you have an Android phone, insert it in your phone.
 
-<img src="./images/installSD01.png" style="zoom:90%;" />
+<img src="/images/installSD01.png" style="zoom:90%;" />
 
 Install https://play.google.com/store/apps/details?id=com.rhmsoft.edit on your phone to edit the M5NS.ini file.
 
