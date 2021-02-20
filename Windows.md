@@ -199,4 +199,4 @@ Place the SD card in your M5Stack device. Don't miss the slot else it might fall
 
 </br>
 
-Continue with the setup [here](./Setup.md).
+Continue with the setup [here](/Setup).
