@@ -159,27 +159,12 @@ Congratulations, you programmed your M5Stack.
 
 ### With your computer
 
-Plug your memory to the PC either directly or through an adapter and verify it’s formatted FAT32.
-
-</br>
-
-Copy these two files from the project folder SD: `C:\Users\...\Downloads\M5_NightscoutMon-master\M5_NightscoutMon\SD` to the SD memory.
+Plug your memory to the Mac either directly or through an adapter and verify it’s formatted FAT32.
+Copy the two files below to the SD memory.
 
  ***Note: Don’t copy the folder: just these two files***
 
-[[/images/InstallPC13.png|ALT TEXT]]
-
-Open the M5SN.ini file with a text editor, like Notepad.
-
-</br>
-
-### With an Android phone
-
-If you don't have a way to read it on your PC and you have an Android phone, insert it in your phone.
-
-[[/images/InstallSD01.png|ALT TEXT]]
-
-Install https://play.google.com/store/apps/details?id=com.rhmsoft.edit on your phone to edit the M5NS.ini file.
+[[/images/InstallMac16.png|ALT TEXT]]
 
 </br>
 
