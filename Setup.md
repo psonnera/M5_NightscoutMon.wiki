@@ -4,11 +4,11 @@
 
 Plug your device or reset it (red button on the side), it should boot-up like this
 
-<img src="C:/Data/50 - My Projects/mlukasek/M5_NightscoutMon.wiki/images/ProgM502.png" style="zoom:80%;" />
+[[/images/ProgM502.png|ALT TEXT]]
 
 and display the graphic screen
 
-<img src="C:/Data/50 - My Projects/mlukasek/M5_NightscoutMon.wiki/images/ProgM503.png" style="zoom:80%;" />
+[[/images/ProgM503.png|ALT TEXT]]
 
 </br>
 
@@ -16,7 +16,7 @@ You can now access it through its web server browsing to http://M5ns.local if yo
 
 If you can't connect with M5NS.local, click the right button until reaching the debug screen and note the IP address.
 
-<img src="C:/Data/50 - My Projects/mlukasek/M5_NightscoutMon.wiki/images/ProgM504.png" style="zoom:80%;" />
+[[/images/ProgM504.png|ALT TEXT]]
 
 </br>
 
