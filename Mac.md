@@ -116,66 +116,38 @@ Open this link in a new tab [https://github.com/mlukasek/M5_NightscoutMon/releas
 Select the .zip file matching your device (Core or Core2) and download it:
 ***Note:*** *take the latest release and not the one from the example below*
 
+Allow downloads on "github.com" if required.
+
 [[/images/InstallPC04.png|ALT TEXT]]
 
 </br>
 
-From the Downloads folder, extract the .zip file to `C:\`
+Once completed open your Download folder and navigate to M5_NightscoutMon below firmwares, inside M5Burner_NightscoutMon
 
-**You can extract it wherever you want, but avoid a path name with spaces inside.**
-
-[[/images/InstallPC05.png|ALT TEXT]]
-
-</br>
-
-Click Extract
-
-[[/images/InstallPC06.png|ALT TEXT]]
+[[/images/InstallMac13.png|ALT TEXT]]
 
 </br>
 
 ## Program the M5Stack
 
-Open the device manager and check:
+Right click on the folder and select New terminal at folder.
+A new terminal will open.
 
-1. M5Stack is there
-2. Which COM port it uses
-
-[[/images/InstallPC07.png|ALT TEXT]]
-
-From the folder `C:\M5Burner_NightscoutMon-master` (or the other folder you selected when extracting the .zip file) run the program `M5Burner.exe`
-
-[[/images/InstallPC08.png|ALT TEXT]]
+[[/images/InstallMac14.png|ALT TEXT]]
 
 </br>
 
-If your computer uses Windows Defender you will need to authorize it to run.
+Copy and paste the following command verifying the port is identical to the one you noted before:
 
-[[/images/InstallPC09.png|ALT TEXT]]
-
-This program was provided directly from M5Stack (Shenzhen Mingzhan Information Technology Co., Ltd.) with authorization to redistribute. We consider it as safe to run.
-
-</br>
-
-The application opens, select your COM port, make baudrate 921600 and select the M5_NightscoutMon firmware.
-
-*Note: I removed the COM number to avoid confusion since it might be different.*
-
-[[/images/InstallPC10.png|ALT TEXT]]
+```
+esptool.py --chip esp32 --port /dev/cu.SLAB_USBtoUART --baud 921600 --before default_reset --after hard_reset write_flash -z --flash_freq 40m 0x1000 bootloader_0x1000.bin 0x10000 M5_NightscoutMon.ino.bin 0x8000 M5_NightscoutMon.ino.partitions.bin
+```
 
 </br>
 
-Click `Erase`, you should see messages in the window.
+Wait until the command completes
 
-If you don't see error messages but the operation doesn't seem to complete, skip this step.
-
-[[/images/InstallPC11.png|ALT TEXT]]
-
-</br>
-
-Click `Burn` 
-
-[[/images/InstallPC12.png|ALT TEXT]]
+[[/images/InstallMac15.png|ALT TEXT]]
 
 </br>
 
