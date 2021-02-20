@@ -2,7 +2,7 @@
 
 </br>
 
-This guide explains step by step how to program your M5Stack with the ESP32 utility (Arduino not required).
+This guide explains step by step how to program your M5Stack with the ESPTool utility (Arduino not required).
 
 </br>
 
@@ -55,7 +55,57 @@ Unlock the panel (enter your password) and allow the driver, close Security & Pr
 
 </br>
 
-NB: *If you have previous versions of SiLabs drivers you might need to remove them in order to see the M5Stack serial port.*
+Wait until the install completes and close.
+
+[[/images/InstallMac08.png|ALT TEXT]]
+
+</br>
+
+## Install the ESPTool
+
+</br>
+
+#### Install Homebrew
+
+Open a terminal, copy and paste: 
+
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+```
+
+Enter your password when required, press RETURN to continue. It will take some time, be patient.
+
+[[/images/InstallMac09.png|ALT TEXT]]
+
+</br>
+
+Then enter:
+
+```
+brew install esptool
+```
+
+[[/images/InstallMac10.png|ALT TEXT]]
+
+</br>
+
+Wait until the command completes.
+
+[[/images/InstallMac11.png|ALT TEXT]]
+
+</br>
+
+Connect your M5Stack to an USB plug of your Mac and enter: 
+
+```
+esptool.py flash_id 
+```
+
+If your device is recognized correctly you will get the path of the serial port:
+
+[[/images/InstallMac12.png|ALT TEXT]]
+
+Take note of the port, in this case it is `/dev/cu.SLAB_USBtoUART` (yours might be different)
 
 </br>
 
