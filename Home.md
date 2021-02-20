@@ -7,10 +7,14 @@
 
 </br>
 
+### See the latest features in [CHANGELOG](https://github.com/mlukasek/M5_NightscoutMon/blob/master/CHANGELOG.md)
+
 </br>
 
 ### Easy install with [Windows](../wiki/Windows)
 
 ### Easy install with [Mac](../wiki/Mac)
+
+### Setup with [web server](./Setup)
 
 ### 
