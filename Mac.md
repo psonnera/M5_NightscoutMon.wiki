@@ -39,13 +39,19 @@ Select Open
 
 Click Continue, Continue, Agree to license…
 
-[[/images/InstallMac05.png|ALT TEXT]]
+[[/images/InstallMac05b.png|ALT TEXT]]
 
 </br>
 
 Continue, enter your password, Continue, Open Security Preferences
 
 [[/images/InstallMac06.png|ALT TEXT]]
+
+</br>
+
+Unlock the panel (enter your password) and allow the driver, close Security & Privacy
+
+[[/images/InstallMac07.png|ALT TEXT]]
 
 </br>
 
