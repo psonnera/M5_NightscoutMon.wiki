@@ -1,6 +1,6 @@
 ## Setup the micro SD (now deprecated with SoftAP)
 
-See how to setup your micro SD directly with SoftAP.
+See how to [setup your micro SD directly with SoftAP](./Setup#setup-with-web-softap).
 
 </br>
 
