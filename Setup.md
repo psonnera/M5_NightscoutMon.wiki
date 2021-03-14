@@ -17,15 +17,15 @@ You still can configure manually your SD memory as explained [here](./MicroSD), 
 
 Once programmed (with a recent version), your device will boot-up like this
 
-[[/images/ProgM507.png|ALT TEXT]]
+[[/images/SetupM507.png|ALT TEXT]]
 
 With your mobile phone (example below Android) or a computer set your Wi-Fi to M5NS.
 
-[[/images/ProgM508.png|ALT TEXT]]
+[[/images/SetupM508.png|ALT TEXT]]
 
 Use the password provided on the M5Stack screen to connect.
 
-[[/images/ProgM509.png|ALT TEXT]]
+[[/images/SetupM509.png|ALT TEXT]]
 
 Open a browser to setup the device. Go to the following page: [http://192.168.0.1](http://192.168.0.1)
 
