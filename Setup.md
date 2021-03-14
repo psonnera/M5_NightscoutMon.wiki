@@ -23,7 +23,7 @@ With your mobile phone (example below Android) or a computer set your Wi-Fi to M
 
 [[/images/SetupM508.png|ALT TEXT]]
 
-Use the password provided on the M5Stack screen to connect.
+Use the password provided on the M5Stack (`SSID passphrase`) screen to connect.
 
 [[/images/SetupM509.png|ALT TEXT]]
 
@@ -47,11 +47,11 @@ Plug your device or reset it (red button on the side), it should boot-up like th
 
 If it remains like this you need to fix your Wi-Fi information that's probably wrong.
 
-[[/images/ProgM510.png|ALT TEXT]]
+[[/images/SetupM510.png|ALT TEXT]]
 
 and display the graphic screen (left fully configured, right only Wi-Fi configured)
 
-[[/images/ProgM503.png|ALT TEXT]] [[/images/ProgM511.png|ALT TEXT]]
+[[/images/ProgM503.png|ALT TEXT]] [[/images/SetupM511.png|ALT TEXT]]
 
 </br>
 
