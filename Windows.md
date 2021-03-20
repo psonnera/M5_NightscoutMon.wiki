@@ -35,6 +35,8 @@ Next, Accept, Next, Finish.
 
 </br>
 
+Connect your M5Stack device and wait a moment to make sure your computer recognized it.
+
 NB: *If you have previous versions of SiLabs drivers you might need to remove them in order to see the M5Stack serial port.*
 
 </br>

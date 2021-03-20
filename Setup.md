@@ -15,6 +15,11 @@ You still can configure manually your SD memory as explained [here](./MicroSD), 
 
 </br>
 
+[SoftAP](https://en.wikipedia.org/wiki/SoftAP) is a software that makes your M5Stack behave like if it was a Wi-Fi access point. When you first start the device, it will be waiting for you to connect to it (at the web address [http://192.168.0.1](http://192.168.0.1)) with your phone or computer so that you can easily configure it to join your own Wi-Fi (home, work, tethering, ...).   
+This state will be only necessary for a short time: once it will be on your own Wi-Fi, you will be able to access it from any device connected to that same Wi-Fi. 
+
+</br>
+
 Once programmed (with a recent version), your device will boot-up like this
 
 [[/images/SetupM507.png|ALT TEXT]]
@@ -35,9 +40,15 @@ You can also complete the setup now with your phone if you want.
 
 Continue [here](./Setup#edit-your-settings).
 
+If you need to make your device boot in SoftAP, hold the left button pressed, reset with the side red button and keep the left button pressed until the Wi-Fi pairing screen shows-up.
+
 </br>
 
 # Setup with web server
+
+</br>
+
+Now that your M5Stack has been configured to connect to your own Wi-Fi, you can connect to it to complete or change its configuration.
 
 </br>
 
@@ -45,11 +56,11 @@ Plug your device or reset it (red button on the side), it should boot-up like th
 
 [[/images/ProgM502.png|ALT TEXT]]
 
-If it remains like this you need to fix your Wi-Fi information that's probably wrong.
+(If it remains like this you need to fix your Wi-Fi information that's probably wrong: reset with the side red button and keep the left button pressed until the Wi-Fi pairing screen shows-up and go back to [SoftAP](#setup-with-web-softap) to check your Wi-Fi credentials).
 
 [[/images/SetupM510.png|ALT TEXT]]
 
-and display the graphic screen (left fully configured, right only Wi-Fi configured)
+and display the graphic screen (fully configured or only Wi-Fi configured)
 
 [[/images/ProgM503.png|ALT TEXT]] [[/images/SetupM511.png|ALT TEXT]]
 
@@ -71,7 +82,7 @@ Your M5Stack_NightscoutMon will display its web page.
 
 # Edit your settings
 
-Selecting the Edit and Change links allows you to change the values. If you started your M5Stack with an SD memory inside, changes will be saved in the SD memory card. If you started without an SD memory, they will be saved in the device internal memory.
+Selecting the Edit and Change links allows you to change the values. If you started your M5Stack with an SD memory inside, changes will be saved in both the SD memory card and the device internal memory.
 
 [[/images/SetupM501.png|ALT TEXT]]
 
@@ -104,3 +115,11 @@ Wait for completion.
 Your device will reboot with the latest version.
 
 [[/images/SetupM506.png|ALT TEXT]]
+
+</br>
+
+## Reset your device settings
+
+Browse to the following page. Internal memory settings will be cleared.
+
+http://M5NS.local/clearconfigflash

@@ -61,6 +61,10 @@ Wait until the install completes and close.
 
 </br>
 
+Connect the M5Stack device to your computer.
+
+</br>
+
 ## Install the ESPTool
 
 </br>
