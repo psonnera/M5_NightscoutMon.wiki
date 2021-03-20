@@ -11,12 +11,12 @@ You still can configure manually your SD memory as explained [here](./MicroSD), 
 
 </br>
 
-# Setup with web SoftAP
+# Initial setup
 
 </br>
 
-[SoftAP](https://en.wikipedia.org/wiki/SoftAP) is a software that makes your M5Stack behave like if it was a Wi-Fi access point. When you first start the device, it will be waiting for you to connect to it (at the web address [http://192.168.0.1](http://192.168.0.1)) with your phone or computer so that you can easily configure it to join your own Wi-Fi (home, work, tethering, ...).   
-This state will be only necessary for a short time: once it will be on your own Wi-Fi, you will be able to access it from any device connected to that same Wi-Fi. 
+When you first boot the programmed device it will start in [SoftAP](https://en.wikipedia.org/wiki/SoftAP) mode: your M5Stack will behave like if it is a Wi-Fi access point. It will be waiting for you to connect to it (at the web address [http://192.168.0.1](http://192.168.0.1)) with your phone or computer so that you can easily configure it to join your own Wi-Fi (home, work, tethering, ...).   
+This state will be only necessary for a short time: once it will be connected to your own Wi-Fi, you will be able to access it from any device connected to that same Wi-Fi. 
 
 </br>
 
@@ -48,7 +48,7 @@ If you need to make your device boot in SoftAP, hold the left button pressed, re
 
 </br>
 
-Now that your M5Stack has been configured to connect to your own Wi-Fi, you can connect to it to complete or change its configuration.
+Now that your M5Stack has been configured to connect to your Wi-Fi network, you can connect to it in order to complete or change its configuration (any time, with any device on the same network).
 
 </br>
 
