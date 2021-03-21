@@ -34,11 +34,21 @@ Use the password provided on the M5Stack (`SSID passphrase`) screen to connect.
 
 Open a browser to setup the device. Go to the following page: [http://192.168.0.1](http://192.168.0.1)
 
-*Note: If you also have a computer it is recommended to setup only your Wi-Fi, save and continue with the web server.*
+*Note: If you want, you can complete setup now with your phone (but you won't be able to update the firmware) see [here](./Setup#edit-your-settings).*
 
-You can also complete the setup now with your phone if you want.
+It is recommended that you setup only your Wi-Fi for now. On the page that opened, scroll down to `WiFi Configuration` and select `edit`.
 
-Continue [here](./Setup#edit-your-settings).
+[[/images/SetupM512.png|ALT TEXT]]
+
+Using the drop down list, select your Wi-Fi and type the security key below, and then OK.
+
+[[/images/SetupM513.png|ALT TEXT]]
+
+Back to the main menu, save the configuration.
+
+[[/images/SetupM502.png|ALT TEXT]]
+
+Once saved, reset your device (red button on the left side) and continue below.
 
 If you need to make your device boot in SoftAP, hold the left button pressed, reset with the side red button and keep the left button pressed until the Wi-Fi pairing screen shows-up.
 
