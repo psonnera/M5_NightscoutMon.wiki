@@ -106,6 +106,8 @@ Once set, scroll down and `Save your configuration`.
 
 ## Update your firmware
 
+Firmware updates are downloaded straight from the [M5_NightscoutMon GitHub repository](https://github.com/psonnera/M5_NightscoutMon) over HTTPS — there is no separate update server, and the device automatically picks the binary matching its own board.
+
 Browse down to Application firmware and select `click to update`.
 
 [[/images/SetupM503.png|ALT TEXT]]
