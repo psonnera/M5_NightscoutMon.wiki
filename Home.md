@@ -9,13 +9,15 @@
 
 ## Getting started
 
-You need an M5Stack device, like the **Basic Core** or the **Core2** ESP32 IoT Development Kit. **GREY** and **FIRE** devices can also be used but they don't add value. You can buy it from the [vendor](https://m5stack.com/collections/m5-core), on [AliExpress](https://www.aliexpress.com/store/3226069) or online sellers like Amazon.
+You need an M5Stack device, like the **Core (BASIC, GRAY, GO, FIRE)**, **Core2**, **CoreS3 / S3SE** or **M5Tough** ESP32 IoT Development Kit. Some more expensive devices can also be used but they don't add value. You can buy it from the [vendor](https://m5stack.com/collections/m5-core), on [AliExpress](https://www.aliexpress.com/store/3226069) or online sellers like Amazon.
 
 [[/images/Hardware01.png|ALT TEXT]]
 
 </br>
 
 You will need Wi-Fi or a smartphone allowing Wi-Fi tethering since internet access is mandatory.
+
+You will need an Android phone (minimum Android version x, USB C recommended) with an USB-C to USB-C cable, or a computer (Windows preferred) to program the device.
 
 </br>
 
@@ -24,7 +26,7 @@ A micro SD card is **optional** if you want to have different sets of settings, 
 
 </br>
 
-If you don't want to keep your device permanently connected to and USB charger (having one is **mandatory** but any charger will do) you'll need to buy one ore more battery extensions. See [this](https://github.com/mlukasek/M5_NightscoutMon#battery) for normal battery lifetime.
+If you don't want to keep your device permanently connected to and USB charger (having one is **mandatory** but any charger will do) you'll need to buy one ore more battery extensions. Verify battery packs are supported by your device. See [this](https://github.com/mlukasek/M5_NightscoutMon#battery) for normal battery lifetime.
 
 [[/images/Hardware02.png|ALT TEXT]]
 
@@ -44,9 +46,11 @@ You need a computer to program your M5Stack.
 
 </br>
 
+### "Easy" install with your [Android](/wiki/Android) smartphone (recommended)
+
 ### "Easy" install guide with [Windows](../wiki/Windows)
 
-### "Easy" install guide with [Mac](../wiki/Mac)
+### Install guide with [Mac](../wiki/Mac)
 
 </br>
 

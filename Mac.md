@@ -2,6 +2,14 @@
 
 </br>
 
+> [!WARNING]
+>
+> This documentation has not been updated recently and might not be usable.
+>
+> Anybody able to help is welcome to PR or create an [issue](https://github.com/psonnera/M5_NightscoutMon/issues).
+
+</br>
+
 This guide explains step by step how to program your M5Stack with the ESPTool utility (Arduino not required).
 
 </br>
@@ -134,7 +142,13 @@ Once completed open your Download folder and navigate to M5_NightscoutMon below 
 
 ## Program the M5Stack
 
-Right click on the folder and select New terminal at folder.
+Right click on the firmware folder matching your device.
+
+- If you have an old M5Stack Core Basic (model prior to May 2020) -> Select **Basic_4MB**.
+- If you have a newer M5Stack Core or a Core 2 model -> Select **ESP32_16MB**.
+- If you have an M5Stack Core 3 model -> Select **CoreS3**.
+
+Select New terminal at folder.
 A new terminal will open.
 
 [[/images/InstallMac14.png|ALT TEXT]]

@@ -15,6 +15,17 @@ You still can configure manually your SD memory as explained [here](./MicroSD), 
 
 </br>
 
+> [!NOTE] 
+>
+> Whenever you will need to return to the SoftAP menu (for example if the Wi-Fi information is wrong) follow this sequence:
+>
+> - hold the left button pressed,
+> - reset with the side red button
+> - keep the left button pressed until the Wi-Fi pairing QR code shows-up.
+
+
+</br>
+
 When you first boot the programmed device it will start in [SoftAP](https://en.wikipedia.org/wiki/SoftAP) mode: your M5Stack will behave like if it is a Wi-Fi access point. It will be waiting for you to connect to it (at the web address [http://192.168.0.1](http://192.168.0.1)) with your phone or computer so that you can easily configure it to join your own Wi-Fi (home, work, tethering, ...).   
 This state will be only necessary for a short time: once it will be connected to your own Wi-Fi, you will be able to access it from any device connected to that same Wi-Fi. 
 
@@ -24,33 +35,36 @@ Once programmed (with a recent version), your device will boot-up like this
 
 [[/images/SetupM507.png|ALT TEXT]]
 
-With your mobile phone (example below Android) or a computer set your Wi-Fi to M5NS.
+With your mobile phone (example below Android), follow the QR code link to join the M5Stack Wi-Fi network.
 
 [[/images/SetupM508.png|ALT TEXT]]
 
-Use the password provided on the M5Stack (`SSID passphrase`) screen to connect.
+Navigate to **http://m5ns.local** (be careful there is no 's' after http: **do not use** https), this is your own M5Stack web page.
+
+You can find the same page navigating to **http://192.168.0.1**
 
 [[/images/SetupM509.png|ALT TEXT]]
 
-Open a browser to setup the device. Go to the following page: [http://192.168.0.1](http://192.168.0.1)
+It is recommended that you setup only your Wi-Fi for now.
 
-*Note: If you want, you can complete setup now with your phone (but you won't be able to update the firmware) see [here](./Setup#edit-your-settings).*
+**Be patient when you click links**: the server is slow and needs some seconds to load the next page.
 
-It is recommended that you setup only your Wi-Fi for now. On the page that opened, scroll down to `WiFi Configuration` and select `edit`.
+On the page that opened, scroll down to `WiFi Configuration` and select `edit`.
 
 [[/images/SetupM512.png|ALT TEXT]]
 
-Using the drop down list, select your Wi-Fi and type the security key below, and then OK.
+1. Using the drop down list, select your Wi-Fi
+2. type the security key below.
+
+3. Scroll down to the bottom, and then **Apply**.
 
 [[/images/SetupM513.png|ALT TEXT]]
 
-Back to the main menu, save the configuration.
+Wi-Fi changes will display. Wait until the device returns to the main menu then **Save Configuration to M5NS.INI**.
 
-[[/images/SetupM502.png|ALT TEXT]]
+[[/images/SetupM514.png|ALT TEXT]]
 
-Once saved, reset your device (red button on the left side) and continue below.
-
-If you need to make your device boot in SoftAP, hold the left button pressed, reset with the side red button and keep the left button pressed until the Wi-Fi pairing screen shows-up.
+Your device will restart and will boot connected to your Wi-Fi network.
 
 </br>
 
@@ -68,7 +82,7 @@ Plug your device or reset it (red button on the side), it should boot-up like th
 
 (If it remains like this you need to fix your Wi-Fi information that's probably wrong: reset with the side red button and keep the left button pressed until the Wi-Fi pairing screen shows-up and go back to [SoftAP](#setup-with-web-softap) to check your Wi-Fi credentials).
 
-[[/images/SetupM510.png|ALT TEXT]]
+[[/images/SetupM510.png|ALT TEXT]]	
 
 and display the graphic screen (fully configured or only Wi-Fi configured)
 
@@ -78,13 +92,13 @@ and display the graphic screen (fully configured or only Wi-Fi configured)
 
 You can now access it through its web server browsing to [http://m5ns.local](http://m5ns.local) if you're on the same network (i.e. the device you use to browse the M5Stack is on the same Wi-Fi you defined in M5NS.ini) and you didn't customize `device_name` in M5NS.ini.
 
-If you can't connect with `M5NS.local`, click the right button until reaching the debug screen and note the IP address.
+If you can't connect with `M5NS.local`, click the right button until reaching the configuration QR code page.
 
 [[/images/ProgM504.png|ALT TEXT]]
 
 </br>
 
-Browse the address to access the web server (it will look like `https://192.168.1.199` but not these numbers).
+You can use your mobile phone (camera), or use the IP address to access the web server (it will look like `https://192.168.1.199` but not necessarily these numbers).
 
 Your M5Stack_NightscoutMon will display its web page.
 
@@ -98,9 +112,7 @@ Selecting the Edit and Change links allows you to change the values. If you star
 
 </br>
 
-Once set, scroll down and `Save your configuration`.
-
-[[/images/SetupM502.png|ALT TEXT]]
+Once set, scroll up and **Save Configuration to M5NS.INI**.
 
 </br>
 
@@ -108,9 +120,17 @@ Once set, scroll down and `Save your configuration`.
 
 Firmware updates are downloaded straight from the [M5_NightscoutMon GitHub repository](https://github.com/psonnera/M5_NightscoutMon) over HTTPS — there is no separate update server, and the device automatically picks the binary matching its own board.
 
-Browse down to Application firmware and select `click to update`.
+Browse down to Application firmware and select **Check for update**.
+
+If a new version is available you can select **click to update** and the device will automatically download and upgrade the firmware.
 
 [[/images/SetupM503.png|ALT TEXT]]
+
+</br>
+
+Alternatively you can click the right button of the device until you reach the configuration page.
+
+If an update is available, you will see UPDATE above the middle button. Click the button to update.
 
 </br>
 
@@ -118,15 +138,9 @@ Browse down to Application firmware and select `click to update`.
 
 </br>
 
-Wait for completion.
+Wait for completion, the device will automatically reboot when updated.
 
 [[/images/SetupM505.jpg|ALT TEXT]]
-
-</br>
-
-Your device will reboot with the latest version.
-
-[[/images/SetupM506.png|ALT TEXT]]
 
 </br>
 
