@@ -46,7 +46,7 @@ You need a computer to program your M5Stack.
 
 </br>
 
-### "Easy" install with your [Android](/wiki/Android) smartphone (recommended)
+### "Easy" install with your [Android](../wiki/Android) smartphone (recommended)
 
 ### "Easy" install guide with [Windows](../wiki/Windows)
 
