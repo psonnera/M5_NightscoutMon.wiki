@@ -18,35 +18,35 @@ Download and install **[M5Stack Loader](https://github.com/psonnera/M5StackLoade
 
 </br>
 
-## Open the app and grant permissions
+## Connect the M5Stack
 
-Open the app. It will ask to access your device's location: this is required by Android so the app can list available Wi-Fi networks. Select **While using the app**.
+Plug your M5Stack into your phone with the USB cable.
+
+Allow the app to access the USB device: tick **Always allow** if you don't usually connect other ESP32 devices to your smartphone, or else **Just once**, and tap **OK**.
+
+[[/images/LoaderAP04.png|ALT TEXT]]
+
+</br>
+
+When asked to choose an app for the USB device, select **M5Stack Loader**.
+
+[[/images/LoaderAP05.png|ALT TEXT]]
+
+</br>
+
+### Setup the loader app
+
+The app will open and ask to access your device's location: this is required by Android so the app can list available Wi-Fi networks. Select **While using the app**.
 
 [[/images/LoaderAP02.png|ALT TEXT]]
 
 </br>
-
-Plug your M5Stack into your phone with the USB cable.
 
 Tick **Set up Wi-Fi on the device** and enter your **Password**: the app will then write your Wi-Fi credentials to the device at the same time it flashes the firmware, so it joins your Wi-Fi automatically. Your credentials will not be saved or uploaded anywhere outside of your control.
 
 *If you don't want to enter your Wi-Fi credentials into the app, leave this box unchecked: you'll use SoftAP to configure it*
 
 [[/images/LoaderAP03.png|ALT TEXT]]
-
-</br>
-
-## Authorize the USB connection
-
-Allow the app to access the USB device: tick **Always allow** if you don't usually connect other USB devices to your smartphone, or else **Just once**, and tap **OK**.
-
-[[/images/LoaderAP04.png|ALT TEXT]]
-
-</br>
-
-If asked to choose an app for the USB device, select **M5Stack Loader**.
-
-[[/images/LoaderAP05.png|ALT TEXT]]
 
 </br>
 
