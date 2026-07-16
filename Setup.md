@@ -114,6 +114,8 @@ Selecting the Edit and Change links allows you to change the values. If you star
 
 Once set, scroll up and **Save Configuration to M5NS.INI**.
 
+You might need to reset the M5Stack to validate some changes.
+
 </br>
 
 ## Update your firmware
