@@ -22,15 +22,17 @@ Download and install **[M5Stack Loader](https://github.com/psonnera/M5StackLoade
 
 Plug your M5Stack into your phone with the USB cable.
 
-Allow the app to access the USB device: tick **Always allow** if you don't usually connect other ESP32 devices to your smartphone, or else **Just once**, and tap **OK**.
-
-[[/images/LoaderAP04.png|ALT TEXT]]
-
 </br>
 
 When asked to choose an app for the USB device, select **M5Stack Loader**.
 
 [[/images/LoaderAP05.png|ALT TEXT]]
+
+</br>
+
+Allow the app to access the USB device: tick **Always allow** if you don't usually connect other ESP32 devices to your smartphone, or else **Just once**, and tap **OK**.
+
+[[/images/LoaderAP04.png|ALT TEXT]]
 
 </br>
 
