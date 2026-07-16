@@ -73,9 +73,10 @@ nightscout = sugarmate.io/api/v1/XXXXXX/latest.json
 Make sure the local web server is enabled, like this you'll continue the configuration with a browser later.
 
 ```
-device_name = M5NS
 disable_web_server = 0
 ```
+
+You can leave `device_name` out of the file entirely: the device will pick its own name unique to it, `M5NS-XXXX` (`XXXX` derived from its MAC address), so several devices on the same network never collide on the same `.local` address. If you set `device_name = M5NS` explicitly it is treated the same as leaving it out - that legacy fixed name is replaced by the unique one too. Only set `device_name` to something else if you want to pick your own name.
 
 Browse down the file to `[wlan1]`:
 

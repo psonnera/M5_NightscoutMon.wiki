@@ -82,7 +82,7 @@ Congratulations, you programmed your M5Stack.
 
 ## Configure your device
 
-Tap **Open device configuration** to jump straight to your device's web page.
+Tap **Open device configuration** to jump straight to your device's web page. The app finds it automatically on your Wi-Fi network by its unique name (`m5ns-xxxx.local`, derived from the device's MAC address so it never gets mixed up with another M5Stack on the same network).
 
 [[/images/LoaderAP10.png|ALT TEXT]]
 
@@ -114,7 +114,7 @@ Use the device's built-in **[SoftAP](./Setup#initial-setup)** access point to se
 
 ### Failing to access the configuration window
 
-If **Open device configuration** or `http://m5ns.local` doesn't work, first check whether the device actually joined your Wi-Fi:
+If **Open device configuration** or `http://m5ns-xxxx.local` doesn't work, first check whether the device actually joined your Wi-Fi:
 
 - If the device is still showing a Wi-Fi pairing / QR code screen, it never joined your network — your SSID or password was likely wrong. Re-flash with the correct credentials, or leave **Set up Wi-Fi on the device** unchecked and configure Wi-Fi manually through **[SoftAP](./Setup#initial-setup)**.
 - If the device did join your Wi-Fi, press the device's **right button** repeatedly until you reach its **configuration QR code page**, then scan it with your phone (or read the IP address shown) to open the configuration page directly. This page is also shown in the [Setup guide](./Setup#setup-with-web-server).

@@ -39,7 +39,7 @@ With your mobile phone (example below Android), follow the QR code link to join 
 
 [[/images/SetupM508.png|ALT TEXT]]
 
-Navigate to **http://m5ns.local** (be careful there is no 's' after http: **do not use** https), this is your own M5Stack web page.
+Navigate to **http://m5ns-xxxx.local** (be careful there is no 's' after http: **do not use** https), this is your own M5Stack web page. `xxxx` is 4 characters unique to your device (derived from its MAC address) so several devices on the same network never collide on the same address - it's shown as the Wi-Fi network name (SSID) on the SoftAP pairing screen above, and on the config QR-code page (press the right button to reach it).
 
 You can find the same page navigating to **http://192.168.0.1**
 
@@ -90,9 +90,9 @@ and display the graphic screen (fully configured or only Wi-Fi configured)
 
 </br>
 
-You can now access it through its web server browsing to [http://m5ns.local](http://m5ns.local) if you're on the same network (i.e. the device you use to browse the M5Stack is on the same Wi-Fi you defined in M5NS.ini) and you didn't customize `device_name` in M5NS.ini.
+You can now access it through its web server browsing to `http://m5ns-xxxx.local` (`xxxx` is the same 4-character unique suffix as during SoftAP setup, see above) if you're on the same network (i.e. the device you use to browse the M5Stack is on the same Wi-Fi you defined in M5NS.ini) and you didn't customize `device_name` in M5NS.ini.
 
-If you can't connect with `M5NS.local`, click the right button until reaching the configuration QR code page.
+If you can't connect, click the right button until reaching the configuration QR code page, which shows your device's exact `.local` name and IP address.
 
 [[/images/ProgM504.png|ALT TEXT]]
 
@@ -146,6 +146,6 @@ Wait for completion, the device will automatically reboot when updated.
 
 ## Reset your device settings
 
-Browse to the following page. Internal memory settings will be cleared.
+Browse to the following page (replacing `xxxx` with your device's own unique suffix). Internal memory settings will be cleared.
 
-http://M5NS.local/clearconfigflash
+http://m5ns-xxxx.local/clearconfigflash
