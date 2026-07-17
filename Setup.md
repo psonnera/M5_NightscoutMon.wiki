@@ -106,15 +106,104 @@ Your M5Stack_NightscoutMon will display its web page.
 
 # Edit your settings
 
-Selecting the Edit and Change links allows you to change the values. If you started your M5Stack with an SD memory inside, changes will be saved in both the SD memory card and the device internal memory.
+Selecting the Edit and Change links allows you to change the values. Changes apply immediately in memory; press **Save configuration to M5NS.INI** at the top of the page to write them to the device's internal memory (and to the SD card too, if you started with one inserted).
 
-[[/images/SetupM501.png|ALT TEXT]]
+<!-- TODO: replace with a fresh screenshot of the collapsed section overview (Status / Data source / Display / Colors & thresholds / Alarms & sounds / WiFi & network / Hardware add-ons / System & firmware) -->
+[[/images/SetupM5XX.png|Config page overview]]
 
 </br>
 
-Once set, scroll up and **Save Configuration to M5NS.INI**.
+Some settings (the data source, device name, Wi-Fi networks, time zone/DST) only take effect after a restart. When one of these is pending, a red banner appears and the device restarts automatically the next time you Save.
 
-You might need to reset the M5Stack to validate some changes.
+[[/images/SetupM515.png|ALT TEXT]]
+
+</br>
+
+## Status
+
+Read-only. Wi-Fi SSID, mDNS name (your device's `m5ns-xxxx.local` address), IP and MAC address, battery level, current time, sensor time (timestamp of the last received reading), last sensor value and trend direction.
+
+[[/images/SetupM516.png|ALT TEXT]]
+
+</br>
+
+## Data source
+
+Chooses where glucose data comes from - **only one source is ever active at a time**. Changing the source needs a restart to take effect (see the banner above).
+
+[[/images/SetupM517.png|ALT TEXT]] [[/images/SetupM518.png|ALT TEXT]]
+
+- **Nightscout**: shows **Nightscout URL** (edit: your site address, e.g. `sitename.herokuapp.com`, and **Security token**, left empty if your site isn't [secured](https://nightscout.github.io/nightscout/security/)) and **Filter only SGV values** (only request SGV-type entries from Nightscout).
+
+  [[/images/SetupM519.png|ALT TEXT]]
+
+- **Dexcom Share**: shows **Dexcom account** (edit: use the account that SHARES glucose data, not a follower account; stored on the device SD card / flash in plain text) and **Dexcom server** (US / Outside US / Japan - match the region of your Dexcom account).
+
+  [[/images/SetupM520.png|ALT TEXT]]
+
+</br>
+
+## Display
+
+Controls what's shown on screen and how.
+
+[[/images/SetupM521.png|ALT TEXT]]
+
+- **Display units**: mg/dL or mmol/L - applies to every glucose value shown, including the color thresholds and sound alarms below.
+- **Default page**: which screen shows at startup; the device buttons cycle through the available pages.
+- **Status line**: what the bottom info line shows - sensor info, button function icons, loop info + basal, or openaps info + basal.
+- **Temperature units**: Celsius, Kelvin or Fahrenheit, for the optional temperature sensor add-on.
+
+</br>
+
+## Colors & thresholds
+
+Glucose levels at which the on-screen number changes color: yellow below/above marks the warning band, red below/above marks out of range. Values are in the display units selected above.
+
+[[/images/SetupM522.png|ALT TEXT]]
+
+</br>
+
+## Alarms & sounds
+
+Sound alerts, all thresholds in the display units selected above.
+
+[[/images/SetupM523.png|ALT TEXT]]
+
+- **No-readings warning**: alert after this many minutes without a new reading.
+- **Warning/Alarm sound below/above**: thresholds that trigger the warning or alarm tone.
+- **Snooze timeout** / **Repeat alarm every**: how long a snooze lasts, and how often an unacknowledged alarm repeats.
+- **Warning/Alarm sound volume**: independent volume per tone.
+
+</br>
+
+## WiFi & network
+
+Holds your Wi-Fi networks (see [Initial setup](#initial-setup) above to configure them), plus **Device name** and an **Internal Web Server** enable/disable toggle. Disabling the web server makes this page unreachable until the next restart or setup mode.
+
+</br>
+
+## Hardware add-ons
+
+Only relevant if you've wired the corresponding optional hardware - leave the defaults otherwise.
+
+[[/images/SetupM524.png|ALT TEXT]]
+
+- **LED strip**: mode, pin, LED count and brightness.
+- **Vibration motor**: enable, pin and strength.
+- **Micro Dot pHAT**: enable/disable.
+
+</br>
+
+## System & firmware
+
+[[/images/SetupM525.png|ALT TEXT]]
+
+- **Time offset** / **DST offset**: your time zone in seconds and daylight-saving offset (restart needed).
+- **Restart at time**: daily automatic restart time, or `NORES` to never restart on a schedule.
+- **Restart after N errors**: automatic restart once this many errors have been logged (0 = never).
+- **Developer mode**: enable/disable.
+- **Current firmware version** and **Check for update**: see [Update your firmware](#update-your-firmware) below.
 
 </br>
 
