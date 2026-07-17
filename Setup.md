@@ -108,8 +108,7 @@ Your M5Stack_NightscoutMon will display its web page.
 
 Selecting the Edit and Change links allows you to change the values. Changes apply immediately in memory; press **Save configuration to M5NS.INI** at the top of the page to write them to the device's internal memory (and to the SD card too, if you started with one inserted).
 
-<!-- TODO: replace with a fresh screenshot of the collapsed section overview (Status / Data source / Display / Colors & thresholds / Alarms & sounds / WiFi & network / Hardware add-ons / System & firmware) -->
-[[/images/SetupM5XX.png|Config page overview]]
+[[/images/SetupM526.png|Config page overview]]
 
 </br>
 
