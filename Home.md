@@ -11,7 +11,7 @@
 
 You need an M5Stack device, like the **<u>Core Basic</u>** ESP32 IoT Development Kit.
 
-You can buy it from the [vendor](https://m5stack.com/collections/m5-core), on [AliExpress](https://www.aliexpress.com/store/3226069) or online sellers like Amazon, RS Components, Reichelt, .... and it should cost less than 60€ - US$70 shipped (July 2026 prices).
+You can buy it from the [vendor](https://m5stack.com/collections/m5-core), on [AliExpress](https://www.aliexpress.com/store/911661199) or online sellers like Amazon, RS Components, Reichelt, .... and it should cost less than 60€ - US$70 shipped (July 2026 prices).
 
 Some more expensive devices like Core GRAY, GO, FIRE, Core2, CoreS3 / S3SE or M5Tough can also be used but **they don't add value**.
 

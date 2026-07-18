@@ -1,16 +1,3 @@
-# SD or not?
-
-The device can be used with and without micro SD memory. The decision will be taken at reset time by M5NightscoutMon.
-
-- If you reset and insert a micro SD it will use and save the configuration of the SD memory file M5NS.ini.  
-- If you reset and don't have an SD memory in the device it will use the information saved in its own memory.
-
-This allows you to quickly jump from one configuration to another.
-
-You still can configure manually your SD memory as explained [here](./MicroSD), but we recommend using the SoftAP feature.
-
-</br>
-
 # Initial setup
 
 </br>
@@ -19,9 +6,16 @@ You still can configure manually your SD memory as explained [here](./MicroSD), 
 >
 > Whenever you will need to return to the SoftAP menu (for example if the Wi-Fi information is wrong) follow this sequence:
 >
+> **Basic**
+>
 > - hold the left button pressed,
 > - reset with the side red button
 > - keep the left button pressed until the Wi-Fi pairing QR code shows-up.
+>
+> **Core2**
+>
+> - reset with the bottom left button
+> - touch CONFIG (left button) during restart
 
 
 </br>
@@ -33,17 +27,21 @@ This state will be only necessary for a short time: once it will be connected to
 
 Once programmed (with a recent version), your device will boot-up like this
 
-[[/images/SetupM507.png|ALT TEXT]]
+[[/images/SetupM507.jpg|ALT TEXT]]
 
 With your mobile phone (example below Android), follow the QR code link to join the M5Stack Wi-Fi network.
 
-[[/images/SetupM508.png|ALT TEXT]]
+Since this network has no internet access, your phone may warn you about it - choose **Connect only this time** (or **Always connect** if you prefer).
+
+[[/images/SetupM529.jpg|ALT TEXT]]
+
+[[/images/SetupM508.jpg|ALT TEXT]] [[/images/SetupM527.jpg|ALT TEXT]]
 
 Navigate to **http://m5ns-xxxx.local** (be careful there is no 's' after http: **do not use** https), this is your own M5Stack web page. `xxxx` is 4 characters unique to your device (derived from its MAC address) so several devices on the same network never collide on the same address - it's shown as the Wi-Fi network name (SSID) on the SoftAP pairing screen above, and on the config QR-code page (press the right button to reach it).
 
 You can find the same page navigating to **http://192.168.0.1**
 
-[[/images/SetupM509.png|ALT TEXT]]
+[[/images/SetupM509.jpg|ALT TEXT]] [[/images/SetupM528.jpg|ALT TEXT]]
 
 It is recommended that you setup only your Wi-Fi for now.
 
@@ -53,8 +51,9 @@ On the page that opened, scroll down to `WiFi Configuration` and select `edit`.
 
 [[/images/SetupM512.png|ALT TEXT]]
 
-1. Using the drop down list, select your Wi-Fi
-2. type the security key below.
+1. Using the drop down list, select your Wi-Fi.
+   If you need to set another Wi-Fi name, manually enter the SSID name.
+2. Type the security key below.
 
 3. Scroll down to the bottom, and then **Apply**.
 
@@ -139,6 +138,10 @@ Chooses where glucose data comes from - **only one source is ever active at a ti
 - **Dexcom Share**: shows **Dexcom account** (edit: use the account that SHARES glucose data, not a follower account; stored on the device SD card / flash in plain text) and **Dexcom server** (US / Outside US / Japan - match the region of your Dexcom account).
 
   [[/images/SetupM520.png|ALT TEXT]]
+
+- **LibreLinkUp**: shows **LibreLinkUp account** (edit: use a LibreLinkUp follower account, not the LibreView account itself; stored on the device SD card / flash in plain text) and **LibreLinkUp region** (one of the 12 LibreLinkUp regions - if you pick the wrong one, it self-corrects automatically the first time the device logs in successfully).
+
+  [[/images/SetupM530.png|ALT TEXT]]
 
 </br>
 
@@ -237,5 +240,22 @@ Wait for completion, the device will automatically reboot when updated.
 ## Reset your device settings
 
 Browse to the following page (replacing `xxxx` with your device's own unique suffix). Internal memory settings will be cleared.
+
+If you don't have an SD memory, you will need to run SoftAP to recover Wi-Fi connection.
+
+</br>
+
+## SD or not?
+
+The device can be used with and without micro SD memory. The decision will be taken at reset time by M5NightscoutMon.
+
+- If you reset and insert a micro SD it will use and save the configuration of the SD memory file M5NS.ini.  
+- If you reset and don't have an SD memory in the device it will use the information saved in its own memory.
+
+This allows you to quickly jump from one configuration to another.
+
+You still can configure manually your SD memory as explained [here](./MicroSD), but we recommend using the SoftAP feature.
+
+</br>
 
 http://m5ns-xxxx.local/clearconfigflash
