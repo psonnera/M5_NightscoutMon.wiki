@@ -35,13 +35,19 @@ Since this network has no internet access, your phone may warn you about it - ch
 
 [[/images/SetupM529.jpg|ALT TEXT]]
 
+Wait until you phone connects to the M5Stack Wi-Fi.
+
 [[/images/SetupM508.jpg|ALT TEXT]] [[/images/SetupM527.jpg|ALT TEXT]]
 
 Navigate to **http://m5ns-xxxx.local** (be careful there is no 's' after http: **do not use** https), this is your own M5Stack web page. `xxxx` is 4 characters unique to your device (derived from its MAC address) so several devices on the same network never collide on the same address - it's shown as the Wi-Fi network name (SSID) on the SoftAP pairing screen above, and on the config QR-code page (press the right button to reach it).
 
 You can find the same page navigating to **http://192.168.0.1**
 
-[[/images/SetupM509.jpg|ALT TEXT]] [[/images/SetupM528.jpg|ALT TEXT]]
+[[/images/SetupM509.jpg|ALT TEXT]]
+
+The M5Stack configuration web page will open.
+
+[[/images/SetupM528.jpg|ALT TEXT]]
 
 It is recommended that you setup only your Wi-Fi for now.
 
