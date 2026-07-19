@@ -231,6 +231,8 @@ Alternatively you can click the right button of the device until you reach the c
 
 If an update is available, you will see UPDATE above the middle button. Click the button to update.
 
+[[/images/SetupM531.jpg|Device configuration page showing the UPDATE label above the middle button]]
+
 </br>
 
 [[/images/SetupM504.png|ALT TEXT]]
