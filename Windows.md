@@ -2,7 +2,13 @@
 
 </br>
 
-This guide explains step by step how to program your M5Stack with the M5Burner utility (Arduino not required).
+> [!NOTE]
+>
+> This page describes the new installation method using the official M5Burner v3 utility.
+
+</br>
+
+This guide explains step by step how to program your M5Stack with the official M5Stack M5Burner utility (Arduino not required).
 
 </br>
 
@@ -10,114 +16,125 @@ This guide explains step by step how to program your M5Stack with the M5Burner u
 
 </br>
 
-#### If your computer runs Windows 10 and above
+Connect your M5Stack device to your computer with the USB cable, open the device manager (right click on the Start button > Device Manager) and check under **Ports (COM & LPT)** if a new COM port appeared.
 
-- Go here: https://docs.m5stack.com/#/en/arduino/arduino_development and download the driver.
+[[/images/InstallPC07b.png|Device manager showing the M5Stack COM port]]
 
-[[/images/InstallPC02.png|ALT TEXT]]
-</br>
-
-#### If you’re running an older version of Windows
-
-- Go to of SiLabs https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers and choose the version matching your operating system.
-
-[[/images/InstallPC01.png|ALT TEXT]]
+**If a new COM port appears, no driver is needed: skip to [Download and install M5Burner](#download-and-install-m5burner).**
 
 </br>
 
-In the Downloads folder, extract the .zip file
+If no port appeared, go to the [M5Stack download page](https://docs.m5stack.com/en/download?id=usb%20driver), section **USB Driver**, and download the driver matching your device:
 
-Open the extracted folder and run the installer for the correct platform type of the driver.
+- **CH9102 chip** (most recent Basic and Core2 units): `CH9102_VCP_SER_Windows`
+- **CP2104 chip** (older Basic and Core units): `CP210x_VCP_Windows`. Also available from SiLabs: https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers
+
+[[/images/InstallPC02b.png|M5Stack USB Driver download page]]
+
+</br>
+
+In the Downloads folder, extract the .zip file, open the extracted folder and run the installer for the correct platform type of the driver (x64 for most computers).
+
+[[/images/InstallPC02.png|Extracting the USB driver .zip file]]
 
 Next, Accept, Next, Finish.
 
-[[/images/InstallPC03.png|ALT TEXT]]
-
 </br>
 
-Connect your M5Stack device and wait a moment to make sure your computer recognized it.
+Reconnect your M5Stack device and check the COM port appears in the device manager.
 
 NB: *If you have previous versions of SiLabs drivers you might need to remove them in order to see the M5Stack serial port.*
 
 </br>
 
-## Download the latest release
-
-Open this link in a new tab [https://github.com/psonnera/M5_NightscoutMon/releases](https://github.com/psonnera/M5_NightscoutMon/releases)
-
-Download the zip containing all versions:
-***Note:*** *take the latest release and not the one from the example below*
-
-[[/images/InstallPC04.png|ALT TEXT]]
+## Download and install M5Burner
 
 </br>
 
-From the Downloads folder, extract the .zip file to `C:\`
+Go to the official M5Burner page https://docs.m5stack.com/en/uiflow/m5burner and download the **Win x64** version.
+
+[[/images/M5BurnerPC01.png|M5Burner download page]]
+
+</br>
+
+From the Downloads folder, extract the .zip file, for example to `C:\`
 
 **You can extract it wherever you want, but avoid a path name with spaces inside.**
 
-[[/images/InstallPC05.png|ALT TEXT]]
+</br>
+
+From the extracted folder, run `M5Burner.exe`
+
+If Windows Defender SmartScreen shows a warning, click **More info** then **Run anyway**. M5Burner is the official flashing tool from M5Stack, it is safe to run.
+
+[[/images/InstallPC09.png|Windows Defender SmartScreen]]
 
 </br>
 
-Click Extract
-
-[[/images/InstallPC06.png|ALT TEXT]]
+## Get the M5_NightscoutMon firmware
 
 </br>
 
-## Program the M5Stack
+The firmware is published on M5Burner by the developer and is found with the search bar.
 
-Open the device manager and check:
+1. In M5Burner, click the login button at the top right corner and log in with your M5Stack account (create a free account if you don't have one, it is required to download shared firmware).
 
-1. M5Stack is there
-2. Which COM port it uses
+[[/images/M5BurnerPC03.png|M5Burner login]]
 
-[[/images/InstallPC07.png|ALT TEXT]]
+2. In the **Device Type** list on the left, select your device: **CORE** for a Basic / Core / Gray, or **CORE2 & TOUGH** for a Core2 / Tough.
 
-From the folder `C:\M5Burner_NightscoutMon-master` (or the other folder you selected when extracting the .zip file) run the program `M5Burner.exe`
+3. Type **Nightscout** in the search bar at the top and press Enter.
 
-[[/images/InstallPC08.png|ALT TEXT]]
+4. On the **NightscoutMon** result, click **Download**.
 
-</br>
+[[/images/M5BurnerPC04.png|CORE: select the device, search Nightscout and click Download]]
 
-If your computer uses Windows Defender you will need to authorize it to run.
+For a Core2 or Tough, select **CORE2 & TOUGH** instead:
 
-[[/images/InstallPC09.png|ALT TEXT]]
-
-This program was provided directly from M5Stack (Shenzhen Mingzhan Information Technology Co., Ltd.) with authorization to redistribute. We consider it as safe to run.
+[[/images/M5BurnerPC05.png|CORE2 & TOUGH: select the device, search Nightscout and click Download]]
 
 </br>
 
-The application opens, select your **COM** port, and make baudrate **921600**.
-
-*Note: I removed the COM number to avoid confusion since it might be different.*
-
-[[/images/InstallPC10.png|ALT TEXT]]
+## Flash the firmware
 
 </br>
 
-select the M5_NightscoutMon firmware, **matching your device**:
+Once downloaded, the firmware entry shows **Remove** and **Burn** buttons. Click **Burn**.
 
-- If you have an old M5Stack Core Basic (model prior to May 2020) -> Select the first line.
-- If you have a newer M5Stack Core or a Core 2 model -> Select the second line.
-- If you have an M5Stack Core 3 model -> Select the third line.
-
-[[/images/InstallPC10b.png|ALT TEXT]]
+[[/images/M5BurnerPC07.png|The Burn button on the downloaded firmware]]
 
 </br>
 
-Click `Erase`, you should see messages in the window.
+A **Notice** warns that this is unofficial firmware. This is expected: M5_NightscoutMon is a community firmware, not published by M5Stack. Click **Continue**.
 
-If you don't see error messages but the operation doesn't seem to complete, skip this step.
-
-[[/images/InstallPC11.png|ALT TEXT]]
+[[/images/M5BurnerPC08.png|Unofficial firmware notice]]
 
 </br>
 
-Click `Burn` 
+The burn window opens:
 
-[[/images/InstallPC12.png|ALT TEXT]]
+1. Check your M5Stack device is connected.
+2. Select the **COM** port of your device (the one you saw in the device manager).
+3. Select baudrate **921600**.
+4. Click **Start**.
+
+[[/images/M5BurnerPC06.png|Burn window with COM port and baudrate]]
+
+</br>
+
+The firmware is written to your device, showing the progress:
+
+[[/images/M5BurnerPC09.png|Burning in progress]]
+
+</br>
+
+When it finishes, **Burn successfully, click here to return** appears. Click it to return to M5Burner.
+
+[[/images/M5BurnerPC10.png|Burn completed successfully]]
+
+</br>
+
+*Troubleshooting: if the burn fails or stops, try again with a lower baudrate (115200), use a different USB cable or USB port, and make sure no other program (Arduino IDE, serial monitor) is using the COM port.*
 
 </br>
 
@@ -126,3 +143,9 @@ Congratulations, you programmed your M5Stack.
 </br>
 
 Continue with the setup [here](./Setup).
+
+</br>
+
+---
+
+*Looking for the previous installation method? See the [old Windows instructions](./WindowsOld).*
