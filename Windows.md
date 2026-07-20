@@ -77,15 +77,11 @@ If Windows Defender SmartScreen shows a warning, click **More info** then **Run 
 
 The firmware is published on M5Burner by the developer and is found with the search bar.
 
-1. In M5Burner, click the login button at the top right corner and log in with your M5Stack account (create a free account if you don't have one, it is required to download shared firmware).
+1. In the **Device Type** list on the left, select your device: **CORE** for a Basic / Core / Gray, or **CORE2 & TOUGH** for a Core2 / Tough.
 
-[[/images/M5BurnerPC03.png|M5Burner login]]
+2. Type **Nightscout** in the search bar at the top and press Enter.
 
-2. In the **Device Type** list on the left, select your device: **CORE** for a Basic / Core / Gray, or **CORE2 & TOUGH** for a Core2 / Tough.
-
-3. Type **Nightscout** in the search bar at the top and press Enter.
-
-4. On the **NightscoutMon** result, click **Download**.
+3. On the **NightscoutMon** result, click **Download**.
 
 [[/images/M5BurnerPC04.png|CORE: select the device, search Nightscout and click Download]]
 
