@@ -145,7 +145,7 @@ Chooses where glucose data comes from - **only one source is ever active at a ti
 
   [[/images/SetupM520.png|ALT TEXT]]
 
-- **LibreLinkUp**: shows **LibreLinkUp account** (edit: use a LibreLinkUp follower account, not the LibreView account itself; stored on the device SD card / flash in plain text) and **LibreLinkUp region** (one of the 12 LibreLinkUp regions - if you pick the wrong one, it self-corrects automatically the first time the device logs in successfully).
+- **LibreLinkUp**: shows **LibreLinkUp account** (edit: use a LibreLinkUp follower account, not the LibreView account itself; stored on the device SD card / flash in plain text) and **LibreLinkUp region** (leave at **Auto (detect)**, the default: the device logs in through LibreLinkUp's universal entry point and detects your region automatically).
 
   [[/images/SetupM530.png|ALT TEXT]]
 
