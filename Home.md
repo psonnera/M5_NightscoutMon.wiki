@@ -66,4 +66,14 @@ You need a computer to program your M5Stack.
 
 ### See the latest features in [CHANGELOG](https://github.com/mlukasek/M5_NightscoutMon/blob/master/CHANGELOG.md)
 
+</br>
+
+## License and credits
+
+M5_NightscoutMon is free software under the **[GNU GPL v3 (or later)](https://github.com/psonnera/M5_NightscoutMon/blob/master/LICENSE)** — Copyright (C) 2018-2023 Martin Lukasek, Copyright (C) 2021-2026 Patrick Sonnerat and contributors. It comes with no warranty of any kind.
+
+It includes and adapts third-party code — IniFile by Steve Marple (LGPL v2.1), the IoT Icon Set by Artur Funk (GPL v3), DHT12 by Bobadas (public domain), M5Stack's SHT3X example code (MIT), font aliases from Bodmer's TFT_eSPI (FreeBSD), and the Dexcom Share / LibreLinkUp follower protocols adapted from [ktomy/nightscout-clock](https://github.com/ktomy/nightscout-clock) (LGPL v2.1) — and builds on the M5Unified/M5GFX (MIT), ArduinoJson (MIT), Adafruit NeoPixel (LGPL v3) and Arduino_GFX (BSD 2-Clause) libraries. The full list is in the repository's [License and credits](https://github.com/psonnera/M5_NightscoutMon#license-and-credits) section.
+
+The [Web Flasher](../wiki/WebFlasher) uses [ESP Web Tools](https://esphome.github.io/esp-web-tools/) (Apache 2.0). The Android [M5Stack Loader](https://github.com/psonnera/M5StackLoader) app is a separate GPL-3.0 project with its own [third-party notices](https://github.com/psonnera/M5StackLoader/blob/master/THIRD-PARTY-NOTICES.md).
+
 ### 

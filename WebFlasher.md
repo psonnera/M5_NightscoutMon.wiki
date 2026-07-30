@@ -89,3 +89,7 @@ Congratulations, you programmed your device.
 </br>
 
 Continue with the setup [here](./Setup).
+
+</br>
+
+*The web flasher is powered by [ESP Web Tools](https://esphome.github.io/esp-web-tools/) (Apache 2.0). The firmware it installs is [M5_NightscoutMon](https://github.com/psonnera/M5_NightscoutMon), free software under the GNU GPL v3 — see its [license and credits](https://github.com/psonnera/M5_NightscoutMon#license-and-credits).*
