@@ -10,9 +10,21 @@
 
 </br>
 
-The Web Flasher works with **Google Chrome** or **Microsoft Edge** on a desktop computer
-(Windows, Mac or Linux). It does not work with Firefox or Safari, nor on phones and tablets —
-for Android use the [Android](./Android) method instead.
+## What you need
+
+</br>
+
+The Web Flasher runs on **any desktop or laptop computer** — the operating system does not
+matter, only the browser does:
+
+- **Works**: Google Chrome or Microsoft Edge, on Windows, Mac, Linux or ChromeOS. Other
+  Chromium-based browsers generally work too (in Brave you must first enable Web Serial in the
+  browser settings).
+- **Does not work**: Firefox and Safari (on any system — they do not support the Web Serial
+  technology the flasher relies on).
+- **Does not work**: phones and tablets, including iPhone/iPad and Android, even with Chrome
+  installed — mobile browsers have no Web Serial. For Android phones use the
+  [Android](./Android) method instead.
 
 </br>
 
@@ -23,12 +35,17 @@ for Android use the [Android](./Android) method instead.
 Connect your device to the computer with a USB **data** cable (some cables are charge-only and
 will not work).
 
-- **M5Stack Basic / Gray / Fire**: needs the CP2104 driver, also available from
+**On Mac and Linux** the needed drivers are already part of the system — normally nothing to
+install, whatever the device.
+
+**On Windows**, a driver may be needed depending on the device:
+
+- **M5Stack Basic / Gray / Fire**: CP2104 driver, also available from
   [SiLabs](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers).
-- **M5Stack Core2 / Tough** (and most recent Basic units): needs the
+- **M5Stack Core2 / Tough** (and most recent Basic units):
   [CH9102 driver](https://docs.m5stack.com/en/download?id=usb%20driver).
-- **M5Stack CoreS3 / S3SE** and **Guition JC3248W535**: no driver needed on Windows 10/11,
-  Mac or Linux.
+- **M5Stack CoreS3 / S3SE** and **Guition JC3248W535**: no driver needed — these use the USB
+  port built into the chip itself.
 
 On Windows you can check in the device manager (right click on the Start button > Device
 Manager) that a new **COM** port appears under **Ports (COM & LPT)** when you plug the device.
