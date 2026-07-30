@@ -5,6 +5,8 @@
 > [!NOTE]
 >
 > This page describes the new installation method using the official M5Burner v3 utility.
+>
+> Even simpler: the [Web Flasher](./WebFlasher) programs the device straight from Chrome or Edge, with nothing to install.
 
 </br>
 

@@ -15,6 +15,8 @@ You can buy it from the [vendor](https://m5stack.com/collections/m5-core), on [A
 
 Some more expensive devices like Core GRAY, GO, FIRE, Core2, CoreS3 / S3SE or M5Tough can also be used but **they don't add value**.
 
+A low-cost alternative is the **Guition JC3248W535**, a 3.5" 320×480 touch display with the same ESP32-S3 chip as the CoreS3, sold on AliExpress for around 15€ - US$20. It has no buttons and no battery option, but works well as a permanently powered bedside or desk monitor. It can only be programmed with the [Web Flasher](../wiki/WebFlasher).
+
 [[/images/Hardware01.png|ALT TEXT]]
 
 </br>
@@ -51,6 +53,8 @@ You need a computer to program your M5Stack.
 </br>
 
 ### "Easy" install with your [Android](../wiki/Android) smartphone (recommended)
+
+### "Easiest" install from your [web browser](../wiki/WebFlasher) — Chrome/Edge on any computer, and the only method for the Guition JC3248W535
 
 ### "Easy" install guide with [Windows](../wiki/Windows)
 
