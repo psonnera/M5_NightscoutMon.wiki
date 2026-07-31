@@ -60,6 +60,8 @@ You need a computer to program your M5Stack.
 
 ### Install guide with [Mac](../wiki/Mac)
 
+### For developers: build the firmware from source with the [Arduino IDE](../wiki/ArduinoIDE)
+
 </br>
 
 ### Setup with [SoftAP and web server](./Setup)
