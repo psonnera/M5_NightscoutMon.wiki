@@ -7,10 +7,6 @@
 > This is the simplest installation method: nothing to download or install, it works from a web
 > page. It is also the **only** installation method for the Guition JC3248W535 display (which
 > M5Burner does not support) and for the Waveshare ESP32-Touch-LCD-3.5.
->
-> **Waveshare ESP32-Touch-LCD-3.5 = UNTESTED PROTOTYPE:** its firmware compiles but has not yet
-> been validated on real hardware. Flash it only if you own the board and are willing to report
-> what works and what does not.
 
 </br>
 
@@ -50,7 +46,7 @@ install, whatever the device.
   [CH9102 driver](https://docs.m5stack.com/en/download?id=usb%20driver).
 - **M5Stack CoreS3 / S3SE** and **Guition JC3248W535**: no driver needed — these use the USB
   port built into the chip itself.
-- **Waveshare ESP32-Touch-LCD-3.5** (untested prototype): has a USB-to-serial bridge chip (WCH
+- **Waveshare ESP32-Touch-LCD-3.5**: has a USB-to-serial bridge chip (WCH
   CH34x family on recent Waveshare boards); Windows 10/11 usually recognise it out of the box,
   otherwise install the [CH343 driver](https://www.wch-ic.com/downloads/CH343SER_EXE.html).
 

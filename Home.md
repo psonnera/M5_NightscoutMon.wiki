@@ -17,7 +17,7 @@ Some more expensive devices like Core GRAY, GO, FIRE, Core2, CoreS3 / S3SE or M5
 
 A low-cost alternative is the **Guition JC3248W535**, a 3.5" 320×480 touch display with the same ESP32-S3 chip as the CoreS3, sold on AliExpress for around 15€ - US$20. It has no buttons and no battery option, but works well as a permanently powered bedside or desk monitor. It can only be programmed with the [Web Flasher](../wiki/WebFlasher).
 
-**(UNTESTED PROTOTYPE)** A firmware also exists for the **Waveshare ESP32-Touch-LCD-3.5**, a 3.5" 320×480 touch display on a classic ESP32 (16 MB flash, PSRAM) with a battery connector, charger and PWR/BOOT buttons, sold by Waveshare for around US$28 (plus shipping). The port compiles and is available in the [Web Flasher](../wiki/WebFlasher), but it has **not yet been run on real hardware** — expect display orientation, colour, touch, sound or SD issues until it is validated. Feedback from anyone owning the board is welcome.
+A firmware also exists for the **Waveshare ESP32-Touch-LCD-3.5**, a 3.5" 320×480 touch display on a classic ESP32 (16 MB flash, PSRAM) with a battery connector, charger and PWR/BOOT buttons, sold by Waveshare for around US$28 (plus shipping). It is installed from the [Web Flasher](../wiki/WebFlasher) and has been confirmed working on real hardware (August 2026). Feedback from owners of the board is still welcome.
 
 [[/images/Hardware01.png|ALT TEXT]]
 
@@ -56,7 +56,7 @@ You need a computer to program your M5Stack.
 
 ### "Easy" install with your [Android](../wiki/Android) smartphone (recommended)
 
-### "Easiest" install from your [web browser](../wiki/WebFlasher) — Chrome/Edge on any computer, and the only method for the Guition JC3248W535 and the Waveshare ESP32-Touch-LCD-3.5 (untested prototype)
+### "Easiest" install from your [web browser](../wiki/WebFlasher) — Chrome/Edge on any computer, and the only method for the Guition JC3248W535 and the Waveshare ESP32-Touch-LCD-3.5
 
 ### "Easy" install guide with [Windows](../wiki/Windows)
 
