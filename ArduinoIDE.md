@@ -95,13 +95,15 @@ After the first upload by USB, your device behaves like any other: configure it 
 
 </br>
 
-## The Guition JC3248W535 and the Waveshare ESP32-Touch-LCD-3.5
+## The Guition JC3248W535, the Waveshare ESP32-Touch-LCD-3.5 and the 1.54" boards
 
 The JC3248W535 firmware **cannot be built from the Arduino IDE menus**: it needs the `DEVICE_JC3248W535` compiler define applied to every source file (it swaps the M5Unified driver for the board's display shim), plus the *GFX Library for Arduino* pinned at **exactly 1.6.0** (1.6.1 is broken with its AXS15231B panel). The IDE has no way to set a global define.
 
 The same applies to the **Waveshare ESP32-Touch-LCD-3.5** firmware: it needs the `DEVICE_WS_TOUCH_LCD_35` define (its shim is `hal_ws_touchlcd35.h/.cpp`) but no extra library — the ST7796 panel, backlight and FT6336 touch are driven by M5GFX's bundled LovyanGFX classes. Build target: `WS_TouchLCD35`.
 
-To build it, use the PowerShell build script on Windows instead — it handles the define, checks the library versions, and builds any (or all) of the five firmware images:
+The two **1.54" ESP32-S3 boards** share one shim, `hal_lcd154.h/.cpp` (M5GFX's bundled LovyanGFX drives the ST7789 panel and the CST816 touch controller; the ES8311 codec, battery and buttons are handled in the shim). Their defines are `DEVICE_WS_LCD_154` (Waveshare, target `WS_LCD154`) and `DEVICE_SP_LCD_154` (Spotpear, target `SP_LCD154`); no extra library is needed.
+
+To build it, use the PowerShell build script on Windows instead — it handles the define, checks the library versions, and builds any (or all) of the seven firmware images:
 
 ```
 Scripts\setup.bat    (first time only - installs arduino-cli, the esp32 core and all libraries)

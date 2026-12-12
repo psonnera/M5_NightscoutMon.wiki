@@ -4,6 +4,8 @@
 
 This guide explains step by step how to program your M5Stack with the Android **M5Stack Loader** app (Computer not required).
 
+The app also programs the **Waveshare ESP32-S3-LCD-1.54** and the **Spotpear ESP32-S3-LCD-1.54**: they have the same chip as the CoreS3, so the app shows a **Board** drop-down where you pick yours (the M5Stack is preselected). Plug these boards in with **BOOT** held so Android sees them. The Guition JC3248W535 and the Waveshare ESP32-Touch-LCD-3.5 appear in the same drop-down for their respective chips, but the [Web Flasher](./WebFlasher) remains the recommended method for them.
+
 You will need a smartphone with and Android version at least 10, an USB-C to USB-C cable to program the device, recent smartphones are USB-C but check the right type of connector on the phone side. Older phones will not support the app below: try to install it before buying the cable.
 
 Plug your M5Stack device to an USB charger so that it will charge, do it now whilst you prepare the rest. It will boot up with the diagnostics firmware, or the previous version of the NightscoutMon firmware, leave it like that.
@@ -55,6 +57,8 @@ Tick **Set up Wi-Fi on the device** and enter your **Password**: the app will th
 ## Flash the firmware
 
 The app detects your M5Stack model automatically and selects the matching firmware. Check the summary is correct, then tap **Flash firmware**.
+
+If a **Board** drop-down is shown, several supported boards share this chip: leave the preselected M5Stack unless you plugged in one of the other boards listed above.
 
 [[/images/LoaderAP06.png|ALT TEXT]]
 

@@ -6,7 +6,9 @@
 >
 > This is the simplest installation method: nothing to download or install, it works from a web
 > page. It is also the **only** installation method for the Guition JC3248W535 display (which
-> M5Burner does not support) and for the Waveshare ESP32-Touch-LCD-3.5.
+> M5Burner does not support) and for the Waveshare ESP32-Touch-LCD-3.5. The 1.54" boards
+> (Waveshare ESP32-S3-LCD-1.54 and Spotpear ESP32-S3-LCD-1.54) can be flashed here or with the
+> [Android](./Android) app.
 
 </br>
 
@@ -44,8 +46,9 @@ install, whatever the device.
   [SiLabs](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers).
 - **M5Stack Core2 / Tough** (and most recent Basic units):
   [CH9102 driver](https://docs.m5stack.com/en/download?id=usb%20driver).
-- **M5Stack CoreS3 / S3SE** and **Guition JC3248W535**: no driver needed — these use the USB
-  port built into the chip itself.
+- **M5Stack CoreS3 / S3SE**, **Guition JC3248W535**, **Waveshare ESP32-S3-LCD-1.54** and
+  **Spotpear ESP32-S3-LCD-1.54**: no driver needed — these use the USB port built into the chip
+  itself.
 - **Waveshare ESP32-Touch-LCD-3.5**: has a USB-to-serial bridge chip (WCH
   CH34x family on recent Waveshare boards); Windows 10/11 usually recognise it out of the box,
   otherwise install the [CH343 driver](https://www.wch-ic.com/downloads/CH343SER_EXE.html).
@@ -84,7 +87,9 @@ If it is already there, no driver is needed.
 or port. On the CoreS3 hold the reset button ~3 seconds until the green LED lights, then retry.
 On the Guition JC3248W535 hold the **BOOT** button while plugging in the cable, then retry. On the
 Waveshare ESP32-Touch-LCD-3.5 make sure the board is powered on (PWR button) and, if flashing does
-not start, hold **BOOT** while pressing **RESET**. Close
+not start, hold **BOOT** while pressing **RESET**. On the 1.54" boards hold **BOOT** while plugging
+in the cable (the Waveshare must be switched on first with its PWR button); after flashing, unplug
+and replug or press RESET to leave download mode. Close
 any program that could be using the port (Arduino IDE, serial monitor, M5Burner).*
 
 </br>

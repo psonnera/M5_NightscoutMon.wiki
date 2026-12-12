@@ -19,6 +19,10 @@ A low-cost alternative is the **Guition JC3248W535**, a 3.5" 320×480 touch disp
 
 A firmware also exists for the **Waveshare ESP32-Touch-LCD-3.5**, a 3.5" 320×480 touch display on a classic ESP32 (16 MB flash, PSRAM) with a battery connector, charger and PWR/BOOT buttons, sold by Waveshare for around US$28 (plus shipping). It is installed from the [Web Flasher](../wiki/WebFlasher) and has been confirmed working on real hardware (August 2026). Feedback from owners of the board is still welcome.
 
+Two **pocket-size 1.54" boards** (240×240 IPS screen, ESP32-S3 with 16 MB flash and 8 MB PSRAM, built-in speaker, battery charger and buttons) are also supported since December 2026: the **Waveshare ESP32-S3-LCD-1.54** (also sold as *ESP32-S3-Touch-LCD-1.54*, about US$20) and the **Spotpear ESP32-S3-LCD-1.54 "MUMA"** (AliExpress, about 15€ - US$17, often listed as a *"xiaozhi AI" N16R8* kit). The 320×240 interface is scaled down onto their square screen, the three M5Stack buttons are the bottom thirds of the touch screen (plus the physical keys), and they run on a battery. Install them from the [Web Flasher](../wiki/WebFlasher) or the [Android](../wiki/Android) app (pick the board in the drop-down). **These two firmwares are compiled but not yet validated on real hardware** — feedback from owners is very welcome. There is no microSD slot support on the Spotpear, and the Waveshare's slot is only used for a config file like on the M5Stack.
+
+> **Not supported:** the cheap 1.54" **"Smart Weather Clock" cubes** sold on Walmart, Amazon and AliExpress (TAPDRA / Seort "Mini Clock" and similar). They contain an **ESP8266** with 4 MB flash and no buttons, which cannot run this firmware. If you own one, the open-source [GlucoCube](https://github.com/vortecguy/glucocube) project turns it into a Dexcom / Nightscout glucose display.
+
 [[/images/Hardware01.png|ALT TEXT]]
 
 </br>
@@ -56,7 +60,7 @@ You need a computer to program your M5Stack.
 
 ### "Easy" install with your [Android](../wiki/Android) smartphone (recommended)
 
-### "Easiest" install from your [web browser](../wiki/WebFlasher) — Chrome/Edge on any computer, and the only method for the Guition JC3248W535 and the Waveshare ESP32-Touch-LCD-3.5
+### "Easiest" install from your [web browser](../wiki/WebFlasher) — Chrome/Edge on any computer, and the only method for the Guition JC3248W535 and the Waveshare ESP32-Touch-LCD-3.5 (the 1.54" boards can also use the Android app)
 
 ### "Easy" install guide with [Windows](../wiki/Windows)
 
